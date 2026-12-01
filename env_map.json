@@ -248,7 +248,7 @@
         "comment": "bStats is a stat tracker that is entirely anonymous and tracks only basic information about Geyser, such as how many people are online, how many servers are using Geyser, what OS is being used, etc. You can learn more about bStats here: https://bstats.org/. https://bstats.org/plugin/server-implementation/GeyserMC"
     },
     "METRICS_UUID": {
-        "metrics-uuid": "eef72c25-f7ec-4037-8138-79c31beb5c10",
+        "metrics-uuid": "1d86c3a2-df07-4aac-b986-b4dc0148c33f",
         "comment": "The bstats metrics uuid. Do not touch!"
     },
     "DEBUG_MODE": {
