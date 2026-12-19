@@ -1,21 +1,21 @@
 {
-  "name": "Build 2.0.2 with GeyserMC build 1343",
+  "name": "Build 2.0.2 with GeyserMC build 1344",
   "version": "2.0.2",
   "tags": [
-    "portiz93/geysermc-proxy:2.0.2-1343",
+    "portiz93/geysermc-proxy:2.0.2-1344",
     "portiz93/geysermc-proxy:2.0.2",
-    "portiz93/geysermc-proxy:1343",
+    "portiz93/geysermc-proxy:1344",
     "portiz93/geysermc-proxy:latest"
   ],
   "geyser": {
     "version": "2.12.2",
-    "build": 1343,
-    "head_sha": "45481d2d5a43469ccc5012cdae01e4d118b818ce",
-    "time": "2026-12-18T02:24:22.047Z",
+    "build": 1344,
+    "head_sha": "6445847491c69ee2f96830e69e4e9d6075f57363",
+    "time": "2026-12-18T14:51:49.881Z",
     "artifact": {
       "name": "Geyser-Standalone.jar",
-      "url": "https://download.geysermc.org/v2/projects/geyser/versions/2.12.2/builds/1343/downloads/standalone",
-      "sha256": "f77ea6a7c2ebb60a992c44675857b9dd4a1f5c2b7a82ed78603e39bd62b97268"
+      "url": "https://download.geysermc.org/v2/projects/geyser/versions/2.12.2/builds/1344/downloads/standalone",
+      "sha256": "2de725806af53124e9847458dd70ad9d5fea91b6767b365a7da2a89ee891bb13"
     }
   }
 }
